@@ -2,6 +2,7 @@
   "name": "lucina-storybook-site",
   "version": "0.1.0",
   "private": true,
+  "homepage": "https://lucinalo.github.io/adventures-in-storyland",
   "proxy": "http://localhost:3001",
   "dependencies": {
     "@testing-library/jest-dom": "^5.17.0",
@@ -35,6 +36,8 @@
     "dev": "react-scripts start",
     "start": "node server/index.js",
     "build": "react-scripts build",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
@@ -55,5 +58,8 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
   }
 }
